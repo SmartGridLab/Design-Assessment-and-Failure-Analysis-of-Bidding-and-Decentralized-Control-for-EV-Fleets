@@ -1,0 +1,306 @@
+{
+  "aemo": {
+    "center": {
+      "n": 11106,
+      "miss": 209,
+      "pct": 1.88
+    },
+    "violation_ratio_quantiles_25_50_75_90": [
+      1.12,
+      1.28,
+      1.56,
+      2.01
+    ],
+    "pct_within_2x_band": 89.5,
+    "band_tertiles_kw": [
+      23.8,
+      36.4
+    ],
+    "violation_rate_by_band_tertile": {
+      "narrow": {
+        "n": 3708,
+        "miss": 207,
+        "pct": 5.58
+      },
+      "medium": {
+        "n": 3712,
+        "miss": 2,
+        "pct": 0.05
+      },
+      "wide": {
+        "n": 3686,
+        "miss": 0,
+        "pct": 0.0
+      }
+    },
+    "violation_rate_by_target_step_change": {
+      "below_1x_band": {
+        "n": 9717,
+        "miss": 121,
+        "pct": 1.25
+      },
+      "1x_to_3x_band": {
+        "n": 654,
+        "miss": 23,
+        "pct": 3.52
+      },
+      "3x_to_6x_band": {
+        "n": 490,
+        "miss": 24,
+        "pct": 4.9
+      },
+      "ge_6x_band": {
+        "n": 245,
+        "miss": 41,
+        "pct": 16.73
+      }
+    },
+    "lagging_direction_when_change_ge_3x_band": {
+      "n": 65,
+      "miss": 13,
+      "pct": 20.0
+    },
+    "first_step_of_block": {
+      "n": 1855,
+      "miss": 43,
+      "pct": 2.32
+    },
+    "subsequent_steps_of_block": {
+      "n": 9251,
+      "miss": 166,
+      "pct": 1.79
+    },
+    "prev_step_violated": {
+      "n": 246,
+      "miss": 128,
+      "pct": 52.03
+    },
+    "prev_step_in_band": {
+      "n": 10860,
+      "miss": 81,
+      "pct": 0.75
+    },
+    "non_curtailable_ev_share_tertiles": [
+      0.0,
+      0.024
+    ],
+    "violation_rate_by_non_curtailable_ev_share": {
+      "low": {
+        "n": 7136,
+        "miss": 58,
+        "pct": 0.81
+      },
+      "medium": {
+        "n": 279,
+        "miss": 2,
+        "pct": 0.72
+      },
+      "high": {
+        "n": 3691,
+        "miss": 149,
+        "pct": 4.04
+      }
+    },
+    "stations_aligned_with_error_hist_on_violation": {
+      "2": 23,
+      "3": 71,
+      "4": 78,
+      "5": 33,
+      "6": 4
+    },
+    "mean_stations_aligned_with_error_in_band": 2.82,
+    "mean_stations_aligned_with_error_on_violation": 3.64,
+    "mean_stations_saturated_opposing_error_on_violation": 0.14,
+    "mean_stations_saturated_opposing_error_in_band": 0.04,
+    "pct_under_output_positive_error": 16.7,
+    "violation_rate_by_rho_bin": {
+      "0.2-0.3": {
+        "n": 169,
+        "miss": 15,
+        "pct": 8.88
+      },
+      "0.3-0.4": {
+        "n": 252,
+        "miss": 19,
+        "pct": 7.54
+      },
+      "0.4-0.5": {
+        "n": 1771,
+        "miss": 24,
+        "pct": 1.36
+      },
+      "0.5-0.6": {
+        "n": 6502,
+        "miss": 47,
+        "pct": 0.72
+      },
+      "0.6-0.7": {
+        "n": 2142,
+        "miss": 81,
+        "pct": 3.78
+      },
+      "0.7-0.8": {
+        "n": 270,
+        "miss": 23,
+        "pct": 8.52
+      },
+      "0.8-0.9": {
+        "n": 0,
+        "miss": 0,
+        "pct": null
+      }
+    }
+  },
+  "ercot": {
+    "center": {
+      "n": 10685,
+      "miss": 105,
+      "pct": 0.98
+    },
+    "violation_ratio_quantiles_25_50_75_90": [
+      1.08,
+      1.2,
+      1.43,
+      1.52
+    ],
+    "pct_within_2x_band": 99.0,
+    "band_tertiles_kw": [
+      15.1,
+      22.6
+    ],
+    "violation_rate_by_band_tertile": {
+      "narrow": {
+        "n": 3617,
+        "miss": 89,
+        "pct": 2.46
+      },
+      "medium": {
+        "n": 3531,
+        "miss": 14,
+        "pct": 0.4
+      },
+      "wide": {
+        "n": 3537,
+        "miss": 2,
+        "pct": 0.06
+      }
+    },
+    "violation_rate_by_target_step_change": {
+      "below_1x_band": {
+        "n": 9756,
+        "miss": 79,
+        "pct": 0.81
+      },
+      "1x_to_3x_band": {
+        "n": 478,
+        "miss": 10,
+        "pct": 2.09
+      },
+      "3x_to_6x_band": {
+        "n": 331,
+        "miss": 7,
+        "pct": 2.11
+      },
+      "ge_6x_band": {
+        "n": 120,
+        "miss": 9,
+        "pct": 7.5
+      }
+    },
+    "lagging_direction_when_change_ge_3x_band": {
+      "n": 16,
+      "miss": 4,
+      "pct": 25.0
+    },
+    "first_step_of_block": {
+      "n": 1786,
+      "miss": 25,
+      "pct": 1.4
+    },
+    "subsequent_steps_of_block": {
+      "n": 8899,
+      "miss": 80,
+      "pct": 0.9
+    },
+    "prev_step_violated": {
+      "n": 117,
+      "miss": 51,
+      "pct": 43.59
+    },
+    "prev_step_in_band": {
+      "n": 10568,
+      "miss": 54,
+      "pct": 0.51
+    },
+    "non_curtailable_ev_share_tertiles": [
+      0.0,
+      0.031
+    ],
+    "violation_rate_by_non_curtailable_ev_share": {
+      "low": {
+        "n": 6102,
+        "miss": 17,
+        "pct": 0.28
+      },
+      "medium": {
+        "n": 1079,
+        "miss": 1,
+        "pct": 0.09
+      },
+      "high": {
+        "n": 3504,
+        "miss": 87,
+        "pct": 2.48
+      }
+    },
+    "stations_aligned_with_error_hist_on_violation": {
+      "1": 5,
+      "2": 16,
+      "3": 49,
+      "4": 31,
+      "5": 4
+    },
+    "mean_stations_aligned_with_error_in_band": 2.79,
+    "mean_stations_aligned_with_error_on_violation": 3.12,
+    "mean_stations_saturated_opposing_error_on_violation": 0.16,
+    "mean_stations_saturated_opposing_error_in_band": 0.04,
+    "pct_under_output_positive_error": 36.2,
+    "violation_rate_by_rho_bin": {
+      "0.2-0.3": {
+        "n": 235,
+        "miss": 8,
+        "pct": 3.4
+      },
+      "0.3-0.4": {
+        "n": 458,
+        "miss": 8,
+        "pct": 1.75
+      },
+      "0.4-0.5": {
+        "n": 2411,
+        "miss": 20,
+        "pct": 0.83
+      },
+      "0.5-0.6": {
+        "n": 5660,
+        "miss": 35,
+        "pct": 0.62
+      },
+      "0.6-0.7": {
+        "n": 1606,
+        "miss": 18,
+        "pct": 1.12
+      },
+      "0.7-0.8": {
+        "n": 315,
+        "miss": 16,
+        "pct": 5.08
+      },
+      "0.8-0.9": {
+        "n": 0,
+        "miss": 0,
+        "pct": null
+      }
+    }
+  }
+}

@@ -1,0 +1,10 @@
+# Runtime and test dependencies (Python 3.10+)
+torch>=2.0.0
+numpy<2.0,>=1.26.4
+pandas>=2.0.0
+openpyxl>=3.1.0
+matplotlib>=3.5.0
+tensorboard>=2.0.0
+scipy>=1.11.0
+igraph
+pytest>=7.0.0

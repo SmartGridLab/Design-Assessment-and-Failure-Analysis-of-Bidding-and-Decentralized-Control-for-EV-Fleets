@@ -1,0 +1,452 @@
+{
+ "cnt1": {
+  "counts": {
+   "feasible": 1792,
+   "feasible_short_paper": 10,
+   "feasible_short_strict": 0,
+   "feasible_power": 0,
+   "feasible_strict_or_power": 0,
+   "infeasible": 128,
+   "infeasible_short_paper": 5,
+   "infeasible_short_strict": 0,
+   "infeasible_power": 124,
+   "infeasible_strict_or_power": 124
+  },
+  "corr_infeasible_sessions": 0.28991683487140135,
+  "corr_infeasible_need": -0.0010611307741732392,
+  "margin_kwh": {
+   "infeasible": [
+    801.6596031109975,
+    1405.2882466423248,
+    2357.9392653447603
+   ],
+   "feasible": [
+    647.6350996262154,
+    1586.8363647204485,
+    2800.6345370780605
+   ]
+  },
+  "by_seed": [
+   {
+    "day": 0,
+    "ev": 0,
+    "n": 130,
+    "need_kwh": 588.7698875665666,
+    "infeasible": 0,
+    "total": 128
+   },
+   {
+    "day": 0,
+    "ev": 1,
+    "n": 136,
+    "need_kwh": 617.1410904884337,
+    "infeasible": 14,
+    "total": 128
+   },
+   {
+    "day": 0,
+    "ev": 2,
+    "n": 126,
+    "need_kwh": 721.5111550569535,
+    "infeasible": 0,
+    "total": 128
+   },
+   {
+    "day": 1,
+    "ev": 0,
+    "n": 123,
+    "need_kwh": 594.2327196836472,
+    "infeasible": 7,
+    "total": 128
+   },
+   {
+    "day": 1,
+    "ev": 1,
+    "n": 132,
+    "need_kwh": 591.5014906883239,
+    "infeasible": 29,
+    "total": 128
+   },
+   {
+    "day": 1,
+    "ev": 2,
+    "n": 133,
+    "need_kwh": 546.1751132249833,
+    "infeasible": 36,
+    "total": 128
+   },
+   {
+    "day": 2,
+    "ev": 0,
+    "n": 125,
+    "need_kwh": 524.1086863517762,
+    "infeasible": 0,
+    "total": 128
+   },
+   {
+    "day": 2,
+    "ev": 1,
+    "n": 119,
+    "need_kwh": 621.7190813064577,
+    "infeasible": 0,
+    "total": 128
+   },
+   {
+    "day": 2,
+    "ev": 2,
+    "n": 120,
+    "need_kwh": 516.9006154060362,
+    "infeasible": 1,
+    "total": 128
+   },
+   {
+    "day": 3,
+    "ev": 0,
+    "n": 133,
+    "need_kwh": 552.3416593074799,
+    "infeasible": 1,
+    "total": 128
+   },
+   {
+    "day": 3,
+    "ev": 1,
+    "n": 132,
+    "need_kwh": 636.6960764884948,
+    "infeasible": 0,
+    "total": 128
+   },
+   {
+    "day": 3,
+    "ev": 2,
+    "n": 124,
+    "need_kwh": 563.4296750068665,
+    "infeasible": 0,
+    "total": 128
+   },
+   {
+    "day": 4,
+    "ev": 0,
+    "n": 121,
+    "need_kwh": 606.4353112220764,
+    "infeasible": 18,
+    "total": 128
+   },
+   {
+    "day": 4,
+    "ev": 1,
+    "n": 129,
+    "need_kwh": 535.8915101051332,
+    "infeasible": 0,
+    "total": 128
+   },
+   {
+    "day": 4,
+    "ev": 2,
+    "n": 124,
+    "need_kwh": 631.7013706207275,
+    "infeasible": 22,
+    "total": 128
+   }
+  ]
+ },
+ "cnt2": {
+  "counts": {
+   "feasible": 1826,
+   "feasible_short_paper": 10,
+   "feasible_short_strict": 0,
+   "feasible_power": 0,
+   "feasible_strict_or_power": 0,
+   "infeasible": 94,
+   "infeasible_short_paper": 0,
+   "infeasible_short_strict": 0,
+   "infeasible_power": 90,
+   "infeasible_strict_or_power": 90
+  },
+  "corr_infeasible_sessions": 0.41470112129235437,
+  "corr_infeasible_need": 0.005576424624697701,
+  "margin_kwh": {
+   "infeasible": [
+    804.4531221119541,
+    1406.0816943142222,
+    2318.6723465649075
+   ],
+   "feasible": [
+    633.783021721296,
+    1586.0061073975503,
+    2781.2722317598004
+   ]
+  },
+  "by_seed": [
+   {
+    "day": 0,
+    "ev": 0,
+    "n": 130,
+    "need_kwh": 588.7698875665666,
+    "infeasible": 0,
+    "total": 128
+   },
+   {
+    "day": 0,
+    "ev": 1,
+    "n": 136,
+    "need_kwh": 617.1410904884337,
+    "infeasible": 14,
+    "total": 128
+   },
+   {
+    "day": 0,
+    "ev": 2,
+    "n": 126,
+    "need_kwh": 721.5111550569535,
+    "infeasible": 0,
+    "total": 128
+   },
+   {
+    "day": 1,
+    "ev": 0,
+    "n": 123,
+    "need_kwh": 594.2327196836472,
+    "infeasible": 1,
+    "total": 128
+   },
+   {
+    "day": 1,
+    "ev": 1,
+    "n": 132,
+    "need_kwh": 591.5014906883239,
+    "infeasible": 25,
+    "total": 128
+   },
+   {
+    "day": 1,
+    "ev": 2,
+    "n": 133,
+    "need_kwh": 546.1751132249833,
+    "infeasible": 28,
+    "total": 128
+   },
+   {
+    "day": 2,
+    "ev": 0,
+    "n": 125,
+    "need_kwh": 524.1086863517762,
+    "infeasible": 0,
+    "total": 128
+   },
+   {
+    "day": 2,
+    "ev": 1,
+    "n": 119,
+    "need_kwh": 621.7190813064577,
+    "infeasible": 0,
+    "total": 128
+   },
+   {
+    "day": 2,
+    "ev": 2,
+    "n": 120,
+    "need_kwh": 516.9006154060362,
+    "infeasible": 1,
+    "total": 128
+   },
+   {
+    "day": 3,
+    "ev": 0,
+    "n": 133,
+    "need_kwh": 552.3416593074799,
+    "infeasible": 1,
+    "total": 128
+   },
+   {
+    "day": 3,
+    "ev": 1,
+    "n": 132,
+    "need_kwh": 636.6960764884948,
+    "infeasible": 0,
+    "total": 128
+   },
+   {
+    "day": 3,
+    "ev": 2,
+    "n": 124,
+    "need_kwh": 563.4296750068665,
+    "infeasible": 0,
+    "total": 128
+   },
+   {
+    "day": 4,
+    "ev": 0,
+    "n": 121,
+    "need_kwh": 606.4353112220764,
+    "infeasible": 2,
+    "total": 128
+   },
+   {
+    "day": 4,
+    "ev": 1,
+    "n": 129,
+    "need_kwh": 535.8915101051332,
+    "infeasible": 0,
+    "total": 128
+   },
+   {
+    "day": 4,
+    "ev": 2,
+    "n": 124,
+    "need_kwh": 631.7013706207275,
+    "infeasible": 22,
+    "total": 128
+   }
+  ]
+ },
+ "main": {
+  "counts": {
+   "feasible": 1881,
+   "feasible_short_paper": 9,
+   "feasible_short_strict": 0,
+   "feasible_power": 0,
+   "feasible_strict_or_power": 0,
+   "infeasible": 39,
+   "infeasible_short_paper": 0,
+   "infeasible_short_strict": 0,
+   "infeasible_power": 39,
+   "infeasible_strict_or_power": 39
+  },
+  "corr_infeasible_sessions": 0.14585734782166676,
+  "corr_infeasible_need": 0.2611599068076434,
+  "margin_kwh": {
+   "infeasible": [
+    737.7839856243878,
+    1236.7078271844248,
+    1762.3685656013658
+   ],
+   "feasible": [
+    609.1592705736249,
+    1537.945026483504,
+    2599.4096268430926
+   ]
+  },
+  "by_seed": [
+   {
+    "day": 0,
+    "ev": 0,
+    "n": 130,
+    "need_kwh": 588.7698875665666,
+    "infeasible": 0,
+    "total": 128
+   },
+   {
+    "day": 0,
+    "ev": 1,
+    "n": 136,
+    "need_kwh": 617.1410904884337,
+    "infeasible": 14,
+    "total": 128
+   },
+   {
+    "day": 0,
+    "ev": 2,
+    "n": 126,
+    "need_kwh": 721.5111550569535,
+    "infeasible": 0,
+    "total": 128
+   },
+   {
+    "day": 1,
+    "ev": 0,
+    "n": 123,
+    "need_kwh": 594.2327196836472,
+    "infeasible": 0,
+    "total": 128
+   },
+   {
+    "day": 1,
+    "ev": 1,
+    "n": 132,
+    "need_kwh": 591.5014906883239,
+    "infeasible": 2,
+    "total": 128
+   },
+   {
+    "day": 1,
+    "ev": 2,
+    "n": 133,
+    "need_kwh": 546.1751132249833,
+    "infeasible": 1,
+    "total": 128
+   },
+   {
+    "day": 2,
+    "ev": 0,
+    "n": 125,
+    "need_kwh": 524.1086863517762,
+    "infeasible": 0,
+    "total": 128
+   },
+   {
+    "day": 2,
+    "ev": 1,
+    "n": 119,
+    "need_kwh": 621.7190813064577,
+    "infeasible": 0,
+    "total": 128
+   },
+   {
+    "day": 2,
+    "ev": 2,
+    "n": 120,
+    "need_kwh": 516.9006154060362,
+    "infeasible": 0,
+    "total": 128
+   },
+   {
+    "day": 3,
+    "ev": 0,
+    "n": 133,
+    "need_kwh": 552.3416593074799,
+    "infeasible": 0,
+    "total": 128
+   },
+   {
+    "day": 3,
+    "ev": 1,
+    "n": 132,
+    "need_kwh": 636.6960764884948,
+    "infeasible": 0,
+    "total": 128
+   },
+   {
+    "day": 3,
+    "ev": 2,
+    "n": 124,
+    "need_kwh": 563.4296750068665,
+    "infeasible": 0,
+    "total": 128
+   },
+   {
+    "day": 4,
+    "ev": 0,
+    "n": 121,
+    "need_kwh": 606.4353112220764,
+    "infeasible": 0,
+    "total": 128
+   },
+   {
+    "day": 4,
+    "ev": 1,
+    "n": 129,
+    "need_kwh": 535.8915101051332,
+    "infeasible": 0,
+    "total": 128
+   },
+   {
+    "day": 4,
+    "ev": 2,
+    "n": 124,
+    "need_kwh": 631.7013706207275,
+    "infeasible": 22,
+    "total": 128
+   }
+  ]
+ }
+}

@@ -1,0 +1,272 @@
+{
+  "aemo/proposed": {
+    "source": "out/main6_aemo/result_aemo_marl_4cmd_2ev.jsonl",
+    "cases": 40,
+    "model": "wr_cap77wd_aemoplan_6station_resbid_tanh_ls717_20261012_102306",
+    "episode": 2320,
+    "narrow": {
+      "blocks": 1920,
+      "failed_blocks": 130,
+      "violating_steps": 311,
+      "pass_pct": 93.22916666666666,
+      "nonconformities_per_960": 65.0
+    },
+    "within": {
+      "blocks": 1920,
+      "failed_blocks": 101,
+      "violating_steps": 250,
+      "pass_pct": 94.73958333333333,
+      "nonconformities_per_960": 50.5
+    },
+    "across": {
+      "blocks": 1920,
+      "failed_blocks": 88,
+      "violating_steps": 221,
+      "pass_pct": 95.41666666666667,
+      "nonconformities_per_960": 44.0
+    }
+  },
+  "aemo/bid_volume_first": {
+    "source": "out/b0_6_aemo/result_aemo_marl_4cmd_2ev.jsonl",
+    "cases": 40,
+    "model": "wr_cap77wd_aemoplan_6station_b0_tanh_ls717_20261015_140913",
+    "episode": 2000,
+    "narrow": {
+      "blocks": 1920,
+      "failed_blocks": 152,
+      "violating_steps": 361,
+      "pass_pct": 92.08333333333334,
+      "nonconformities_per_960": 76.0
+    },
+    "within": {
+      "blocks": 1920,
+      "failed_blocks": 115,
+      "violating_steps": 289,
+      "pass_pct": 94.01041666666666,
+      "nonconformities_per_960": 57.5
+    },
+    "across": {
+      "blocks": 1920,
+      "failed_blocks": 101,
+      "violating_steps": 256,
+      "pass_pct": 94.73958333333333,
+      "nonconformities_per_960": 50.5
+    }
+  },
+  "aemo/rule_based": {
+    "source": "out/rule6_aemo/result_aemo_rule_4cmd_2ev.jsonl",
+    "cases": 40,
+    "model": null,
+    "episode": null,
+    "narrow": {
+      "blocks": 1920,
+      "failed_blocks": 9,
+      "violating_steps": 32,
+      "pass_pct": 99.53125,
+      "nonconformities_per_960": 4.5
+    },
+    "within": {
+      "blocks": 1920,
+      "failed_blocks": 7,
+      "violating_steps": 29,
+      "pass_pct": 99.63541666666667,
+      "nonconformities_per_960": 3.5
+    },
+    "across": {
+      "blocks": 1920,
+      "failed_blocks": 7,
+      "violating_steps": 29,
+      "pass_pct": 99.63541666666667,
+      "nonconformities_per_960": 3.5
+    }
+  },
+  "aemo/global_only_marl": {
+    "source": "out3/abg6_aemo_maincmd/result_aemo_marl_4cmd_2ev.jsonl",
+    "cases": 40,
+    "model": "wr_cap77wd_aemoplan_6station_resbid_abg_20261013_114010",
+    "episode": 3040,
+    "narrow": {
+      "blocks": 1920,
+      "failed_blocks": 46,
+      "violating_steps": 84,
+      "pass_pct": 97.60416666666667,
+      "nonconformities_per_960": 23.0
+    },
+    "within": {
+      "blocks": 1920,
+      "failed_blocks": 26,
+      "violating_steps": 50,
+      "pass_pct": 98.64583333333333,
+      "nonconformities_per_960": 13.0
+    },
+    "across": {
+      "blocks": 1920,
+      "failed_blocks": 18,
+      "violating_steps": 36,
+      "pass_pct": 99.0625,
+      "nonconformities_per_960": 9.0
+    }
+  },
+  "aemo/proposed_plus_force": {
+    "source": "out3/main6force_aemo/result_aemo_marl_force_4cmd_2ev.jsonl",
+    "cases": 40,
+    "model": "wr_cap77wd_aemoplan_6station_resbid_tanh_ls717_20261012_102306",
+    "episode": 2320,
+    "narrow": {
+      "blocks": 1920,
+      "failed_blocks": 262,
+      "violating_steps": 815,
+      "pass_pct": 86.35416666666667,
+      "nonconformities_per_960": 131.0
+    },
+    "within": {
+      "blocks": 1920,
+      "failed_blocks": 219,
+      "violating_steps": 686,
+      "pass_pct": 88.59375,
+      "nonconformities_per_960": 109.5
+    },
+    "across": {
+      "blocks": 1920,
+      "failed_blocks": 198,
+      "violating_steps": 627,
+      "pass_pct": 89.6875,
+      "nonconformities_per_960": 99.0
+    }
+  },
+  "ercot/proposed": {
+    "source": "out/main6_ercot/result_ercot_marl_4cmd_2ev.jsonl",
+    "cases": 40,
+    "model": "wr_cap77wd_ercotplan_6station_resbid_tanh_ls717_20261013_023145_win20261030",
+    "episode": 2720,
+    "narrow": {
+      "blocks": 1920,
+      "failed_blocks": 93,
+      "violating_steps": 251,
+      "pass_pct": 95.15625,
+      "nonconformities_per_960": 46.5
+    },
+    "within": {
+      "blocks": 1920,
+      "failed_blocks": 81,
+      "violating_steps": 223,
+      "pass_pct": 95.78125,
+      "nonconformities_per_960": 40.5
+    },
+    "across": {
+      "blocks": 1920,
+      "failed_blocks": 74,
+      "violating_steps": 198,
+      "pass_pct": 96.14583333333333,
+      "nonconformities_per_960": 37.0
+    }
+  },
+  "ercot/bid_volume_first": {
+    "source": "out/b0_6_ercot/result_ercot_marl_4cmd_2ev.jsonl",
+    "cases": 40,
+    "model": "wr_cap77wd_ercotplan_6station_b0_tanh_ls717_20261015_123020",
+    "episode": 2000,
+    "narrow": {
+      "blocks": 1920,
+      "failed_blocks": 104,
+      "violating_steps": 370,
+      "pass_pct": 94.58333333333333,
+      "nonconformities_per_960": 52.0
+    },
+    "within": {
+      "blocks": 1920,
+      "failed_blocks": 95,
+      "violating_steps": 339,
+      "pass_pct": 95.05208333333334,
+      "nonconformities_per_960": 47.5
+    },
+    "across": {
+      "blocks": 1920,
+      "failed_blocks": 92,
+      "violating_steps": 314,
+      "pass_pct": 95.20833333333333,
+      "nonconformities_per_960": 46.0
+    }
+  },
+  "ercot/rule_based": {
+    "source": "out/rule6_ercot/result_ercot_rule_4cmd_2ev.jsonl",
+    "cases": 40,
+    "model": null,
+    "episode": null,
+    "narrow": {
+      "blocks": 1920,
+      "failed_blocks": 8,
+      "violating_steps": 19,
+      "pass_pct": 99.58333333333333,
+      "nonconformities_per_960": 4.0
+    },
+    "within": {
+      "blocks": 1920,
+      "failed_blocks": 8,
+      "violating_steps": 19,
+      "pass_pct": 99.58333333333333,
+      "nonconformities_per_960": 4.0
+    },
+    "across": {
+      "blocks": 1920,
+      "failed_blocks": 7,
+      "violating_steps": 17,
+      "pass_pct": 99.63541666666667,
+      "nonconformities_per_960": 3.5
+    }
+  },
+  "ercot/global_only_marl": {
+    "source": "out3/abg6_ercot/result_ercot_marl_4cmd_2ev.jsonl",
+    "cases": 40,
+    "model": "wr_cap77wd_ercotplan_6station_resbid_abg_20261013_114104",
+    "episode": 1600,
+    "narrow": {
+      "blocks": 1920,
+      "failed_blocks": 81,
+      "violating_steps": 285,
+      "pass_pct": 95.78125,
+      "nonconformities_per_960": 40.5
+    },
+    "within": {
+      "blocks": 1920,
+      "failed_blocks": 71,
+      "violating_steps": 254,
+      "pass_pct": 96.30208333333333,
+      "nonconformities_per_960": 35.5
+    },
+    "across": {
+      "blocks": 1920,
+      "failed_blocks": 66,
+      "violating_steps": 226,
+      "pass_pct": 96.5625,
+      "nonconformities_per_960": 33.0
+    }
+  },
+  "ercot/proposed_plus_force": {
+    "source": "out3/main6force_ercot/result_ercot_marl_force_4cmd_2ev.jsonl",
+    "cases": 40,
+    "model": "wr_cap77wd_ercotplan_6station_resbid_tanh_ls717_20261013_023145_win20261030",
+    "episode": 2720,
+    "narrow": {
+      "blocks": 1920,
+      "failed_blocks": 378,
+      "violating_steps": 1546,
+      "pass_pct": 80.3125,
+      "nonconformities_per_960": 189.0
+    },
+    "within": {
+      "blocks": 1920,
+      "failed_blocks": 366,
+      "violating_steps": 1447,
+      "pass_pct": 80.9375,
+      "nonconformities_per_960": 183.0
+    },
+    "across": {
+      "blocks": 1920,
+      "failed_blocks": 355,
+      "violating_steps": 1379,
+      "pass_pct": 81.51041666666666,
+      "nonconformities_per_960": 177.5
+    }
+  }
+}

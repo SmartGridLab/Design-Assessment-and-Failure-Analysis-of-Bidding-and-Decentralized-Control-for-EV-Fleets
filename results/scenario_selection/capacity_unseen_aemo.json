@@ -1,0 +1,590 @@
+{
+ "main": {
+  "counts": {
+   "feasible": 1879,
+   "feasible_any_short": 1495,
+   "feasible_any_exercised": 18,
+   "feasible_any_sum_short": 1239,
+   "feasible_short_blocks": 6631,
+   "feasible_sum_short_blocks": 4985,
+   "infeasible": 41,
+   "infeasible_any_short": 41,
+   "infeasible_any_exercised": 37,
+   "infeasible_any_sum_short": 41,
+   "infeasible_short_blocks": 281,
+   "infeasible_sum_short_blocks": 263
+  },
+  "short_blocks": {
+   "feasible": [
+    0.0,
+    4.0,
+    10.0
+   ],
+   "infeasible": [
+    1.0,
+    7.0,
+    10.0
+   ]
+  },
+  "max_short_kw": {
+   "feasible": [
+    0.0,
+    16.09999942779541,
+    75.61977500915529
+   ],
+   "infeasible": [
+    5.358671998977684,
+    39.19999885559082,
+    75.61977500915529
+   ]
+  },
+  "by_ev": [
+   {
+    "day": 0,
+    "ev": 0,
+    "short_blocks": 0,
+    "infeasible": 0,
+    "total": 128
+   },
+   {
+    "day": 0,
+    "ev": 1,
+    "short_blocks": 6,
+    "infeasible": 11,
+    "total": 128
+   },
+   {
+    "day": 0,
+    "ev": 2,
+    "short_blocks": 1,
+    "infeasible": 2,
+    "total": 128
+   },
+   {
+    "day": 1,
+    "ev": 0,
+    "short_blocks": 2,
+    "infeasible": 0,
+    "total": 128
+   },
+   {
+    "day": 1,
+    "ev": 1,
+    "short_blocks": 10,
+    "infeasible": 5,
+    "total": 128
+   },
+   {
+    "day": 1,
+    "ev": 2,
+    "short_blocks": 8,
+    "infeasible": 4,
+    "total": 128
+   },
+   {
+    "day": 2,
+    "ev": 0,
+    "short_blocks": 0,
+    "infeasible": 0,
+    "total": 128
+   },
+   {
+    "day": 2,
+    "ev": 1,
+    "short_blocks": 4,
+    "infeasible": 0,
+    "total": 128
+   },
+   {
+    "day": 2,
+    "ev": 2,
+    "short_blocks": 4,
+    "infeasible": 0,
+    "total": 128
+   },
+   {
+    "day": 3,
+    "ev": 0,
+    "short_blocks": 4,
+    "infeasible": 0,
+    "total": 128
+   },
+   {
+    "day": 3,
+    "ev": 1,
+    "short_blocks": 1,
+    "infeasible": 0,
+    "total": 128
+   },
+   {
+    "day": 3,
+    "ev": 2,
+    "short_blocks": 2,
+    "infeasible": 0,
+    "total": 128
+   },
+   {
+    "day": 4,
+    "ev": 0,
+    "short_blocks": 5,
+    "infeasible": 1,
+    "total": 128
+   },
+   {
+    "day": 4,
+    "ev": 1,
+    "short_blocks": 0,
+    "infeasible": 0,
+    "total": 128
+   },
+   {
+    "day": 4,
+    "ev": 2,
+    "short_blocks": 7,
+    "infeasible": 18,
+    "total": 128
+   }
+  ]
+ },
+ "cnt1": {
+  "counts": {
+   "feasible": 1774,
+   "feasible_any_short": 1518,
+   "feasible_any_exercised": 70,
+   "feasible_any_sum_short": 1392,
+   "feasible_short_blocks": 16981,
+   "feasible_sum_short_blocks": 12890,
+   "infeasible": 146,
+   "infeasible_any_short": 146,
+   "infeasible_any_exercised": 143,
+   "infeasible_any_sum_short": 144,
+   "infeasible_short_blocks": 3499,
+   "infeasible_sum_short_blocks": 3110
+  },
+  "short_blocks": {
+   "feasible": [
+    0.0,
+    6.0,
+    31.0
+   ],
+   "infeasible": [
+    1.0,
+    29.0,
+    31.0
+   ]
+  },
+  "max_short_kw": {
+   "feasible": [
+    0.0,
+    31.499999046325684,
+    123.89999675750732
+   ],
+   "infeasible": [
+    5.358671998977627,
+    100.79999732971191,
+    123.89999675750732
+   ]
+  },
+  "by_ev": [
+   {
+    "day": 0,
+    "ev": 0,
+    "short_blocks": 0,
+    "infeasible": 0,
+    "total": 128
+   },
+   {
+    "day": 0,
+    "ev": 1,
+    "short_blocks": 7,
+    "infeasible": 11,
+    "total": 128
+   },
+   {
+    "day": 0,
+    "ev": 2,
+    "short_blocks": 1,
+    "infeasible": 2,
+    "total": 128
+   },
+   {
+    "day": 1,
+    "ev": 0,
+    "short_blocks": 15,
+    "infeasible": 13,
+    "total": 128
+   },
+   {
+    "day": 1,
+    "ev": 1,
+    "short_blocks": 30,
+    "infeasible": 35,
+    "total": 128
+   },
+   {
+    "day": 1,
+    "ev": 2,
+    "short_blocks": 29,
+    "infeasible": 41,
+    "total": 128
+   },
+   {
+    "day": 2,
+    "ev": 0,
+    "short_blocks": 0,
+    "infeasible": 0,
+    "total": 128
+   },
+   {
+    "day": 2,
+    "ev": 1,
+    "short_blocks": 6,
+    "infeasible": 0,
+    "total": 128
+   },
+   {
+    "day": 2,
+    "ev": 2,
+    "short_blocks": 8,
+    "infeasible": 0,
+    "total": 128
+   },
+   {
+    "day": 3,
+    "ev": 0,
+    "short_blocks": 9,
+    "infeasible": 0,
+    "total": 128
+   },
+   {
+    "day": 3,
+    "ev": 1,
+    "short_blocks": 4,
+    "infeasible": 0,
+    "total": 128
+   },
+   {
+    "day": 3,
+    "ev": 2,
+    "short_blocks": 4,
+    "infeasible": 0,
+    "total": 128
+   },
+   {
+    "day": 4,
+    "ev": 0,
+    "short_blocks": 31,
+    "infeasible": 26,
+    "total": 128
+   },
+   {
+    "day": 4,
+    "ev": 1,
+    "short_blocks": 6,
+    "infeasible": 0,
+    "total": 128
+   },
+   {
+    "day": 4,
+    "ev": 2,
+    "short_blocks": 10,
+    "infeasible": 18,
+    "total": 128
+   }
+  ]
+ },
+ "cnt2": {
+  "counts": {
+   "feasible": 1819,
+   "feasible_any_short": 1435,
+   "feasible_any_exercised": 60,
+   "feasible_any_sum_short": 1435,
+   "feasible_short_blocks": 14253,
+   "feasible_sum_short_blocks": 11255,
+   "infeasible": 101,
+   "infeasible_any_short": 101,
+   "infeasible_any_exercised": 99,
+   "infeasible_any_sum_short": 101,
+   "infeasible_short_blocks": 2131,
+   "infeasible_sum_short_blocks": 2057
+  },
+  "short_blocks": {
+   "feasible": [
+    0.0,
+    7.0,
+    28.0
+   ],
+   "infeasible": [
+    1.0,
+    27.0,
+    28.0
+   ]
+  },
+  "max_short_kw": {
+   "feasible": [
+    0.0,
+    23.799999237060547,
+    100.79999732971191
+   ],
+   "infeasible": [
+    5.358671998977684,
+    77.6999979019165,
+    100.79999732971191
+   ]
+  },
+  "by_ev": [
+   {
+    "day": 0,
+    "ev": 0,
+    "short_blocks": 0,
+    "infeasible": 0,
+    "total": 128
+   },
+   {
+    "day": 0,
+    "ev": 1,
+    "short_blocks": 7,
+    "infeasible": 11,
+    "total": 128
+   },
+   {
+    "day": 0,
+    "ev": 2,
+    "short_blocks": 1,
+    "infeasible": 1,
+    "total": 128
+   },
+   {
+    "day": 1,
+    "ev": 0,
+    "short_blocks": 13,
+    "infeasible": 3,
+    "total": 128
+   },
+   {
+    "day": 1,
+    "ev": 1,
+    "short_blocks": 28,
+    "infeasible": 28,
+    "total": 128
+   },
+   {
+    "day": 1,
+    "ev": 2,
+    "short_blocks": 27,
+    "infeasible": 38,
+    "total": 128
+   },
+   {
+    "day": 2,
+    "ev": 0,
+    "short_blocks": 0,
+    "infeasible": 0,
+    "total": 128
+   },
+   {
+    "day": 2,
+    "ev": 1,
+    "short_blocks": 4,
+    "infeasible": 0,
+    "total": 128
+   },
+   {
+    "day": 2,
+    "ev": 2,
+    "short_blocks": 7,
+    "infeasible": 0,
+    "total": 128
+   },
+   {
+    "day": 3,
+    "ev": 0,
+    "short_blocks": 7,
+    "infeasible": 0,
+    "total": 128
+   },
+   {
+    "day": 3,
+    "ev": 1,
+    "short_blocks": 1,
+    "infeasible": 0,
+    "total": 128
+   },
+   {
+    "day": 3,
+    "ev": 2,
+    "short_blocks": 3,
+    "infeasible": 0,
+    "total": 128
+   },
+   {
+    "day": 4,
+    "ev": 0,
+    "short_blocks": 21,
+    "infeasible": 2,
+    "total": 128
+   },
+   {
+    "day": 4,
+    "ev": 1,
+    "short_blocks": 0,
+    "infeasible": 0,
+    "total": 128
+   },
+   {
+    "day": 4,
+    "ev": 2,
+    "short_blocks": 9,
+    "infeasible": 18,
+    "total": 128
+   }
+  ]
+ },
+ "cnt4": {
+  "counts": {
+   "feasible": 1893,
+   "feasible_any_short": 997,
+   "feasible_any_exercised": 15,
+   "feasible_any_sum_short": 742,
+   "feasible_short_blocks": 3936,
+   "feasible_sum_short_blocks": 2788,
+   "infeasible": 27,
+   "infeasible_any_short": 27,
+   "infeasible_any_exercised": 24,
+   "infeasible_any_sum_short": 26,
+   "infeasible_short_blocks": 160,
+   "infeasible_sum_short_blocks": 156
+  },
+  "short_blocks": {
+   "feasible": [
+    0.0,
+    1.0,
+    7.0
+   ],
+   "infeasible": [
+    1.0,
+    7.0,
+    7.0
+   ]
+  },
+  "max_short_kw": {
+   "feasible": [
+    0.0,
+    0.6999998092651367,
+    77.6999979019165
+   ],
+   "infeasible": [
+    5.358671998977627,
+    77.6999979019165,
+    77.6999979019165
+   ]
+  },
+  "by_ev": [
+   {
+    "day": 0,
+    "ev": 0,
+    "short_blocks": 0,
+    "infeasible": 0,
+    "total": 128
+   },
+   {
+    "day": 0,
+    "ev": 1,
+    "short_blocks": 5,
+    "infeasible": 5,
+    "total": 128
+   },
+   {
+    "day": 0,
+    "ev": 2,
+    "short_blocks": 1,
+    "infeasible": 2,
+    "total": 128
+   },
+   {
+    "day": 1,
+    "ev": 0,
+    "short_blocks": 0,
+    "infeasible": 0,
+    "total": 128
+   },
+   {
+    "day": 1,
+    "ev": 1,
+    "short_blocks": 1,
+    "infeasible": 1,
+    "total": 128
+   },
+   {
+    "day": 1,
+    "ev": 2,
+    "short_blocks": 4,
+    "infeasible": 0,
+    "total": 128
+   },
+   {
+    "day": 2,
+    "ev": 0,
+    "short_blocks": 0,
+    "infeasible": 0,
+    "total": 128
+   },
+   {
+    "day": 2,
+    "ev": 1,
+    "short_blocks": 0,
+    "infeasible": 0,
+    "total": 128
+   },
+   {
+    "day": 2,
+    "ev": 2,
+    "short_blocks": 4,
+    "infeasible": 0,
+    "total": 128
+   },
+   {
+    "day": 3,
+    "ev": 0,
+    "short_blocks": 4,
+    "infeasible": 0,
+    "total": 128
+   },
+   {
+    "day": 3,
+    "ev": 1,
+    "short_blocks": 0,
+    "infeasible": 0,
+    "total": 128
+   },
+   {
+    "day": 3,
+    "ev": 2,
+    "short_blocks": 0,
+    "infeasible": 0,
+    "total": 128
+   },
+   {
+    "day": 4,
+    "ev": 0,
+    "short_blocks": 6,
+    "infeasible": 1,
+    "total": 128
+   },
+   {
+    "day": 4,
+    "ev": 1,
+    "short_blocks": 0,
+    "infeasible": 0,
+    "total": 128
+   },
+   {
+    "day": 4,
+    "ev": 2,
+    "short_blocks": 7,
+    "infeasible": 18,
+    "total": 128
+   }
+  ]
+ }
+}
